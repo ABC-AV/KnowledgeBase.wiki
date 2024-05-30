@@ -1,4 +1,8 @@
-# Known kit issues
+# Kit issues
+
+If you need to report a problem with Above Bar Church AV equipment and unable to find a suitable team member, please submit [here](https://airtable.com/appCU9peTtvb9t3wx/shrBtO8H5mHJ8Si5n).
+
+## Known kit issues
 
 ### Leader1 radio microphones
 - Fault : The receiver unit for the Leader 1 Handheld/beltpack has an intermittent fault, which causes significant audio interference
