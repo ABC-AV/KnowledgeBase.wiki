@@ -4,4 +4,6 @@ Overtime we will be accumulating useful bits of technical reference and troubles
 
 [Service Checklist](Checklist.md)
 
-[Troubleshooting](troublshooting.md)
+[Troubleshooting](Troubleshooting.md)
+
+[Known kit issues](KitIssues.md)
