@@ -2,7 +2,7 @@
 
 ## On arrival
 ### Projection room
-* [Turn on projector](Projector.md)
+* [Turn on projector](MainAuditoriumProjector.md)
 * Roof blinds
 * Top Corridor Curtain
 * Gallery Curtains
@@ -62,7 +62,7 @@ Start recording
 ### Projection Room
 * Return console key
 * Return batteries and radio packs
-* Turn off projector
+* [Turn off projector](MainAuditoriumProjector.md)
 * Open all blinds and curtains
 * Turn of all circuits
 * Lock lower lock
