@@ -2,7 +2,7 @@
 
 ## On arrival
 ### Projection room
-* Turn on projector
+* [Turn on projector](Projector.md)
 * Roof blinds
 * Top Corridor Curtain
 * Gallery Curtains
