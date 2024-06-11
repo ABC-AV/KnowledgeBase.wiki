@@ -3,7 +3,7 @@
 ## On arrival
 ### Projection room
 * [Turn on projector](MainAuditoriumProjector.md) [ProjectorScreen](ProjectorScreen.md)
-* [Roof blinds](RoofBlinds)
+* [Roof blinds](RoofBlinds.md)
 * Top Corridor Curtain
 * Gallery Curtains
 * Collect batteries and radio packs
