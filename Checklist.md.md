@@ -4,8 +4,8 @@
 ### Projection room
 * [Turn on projector](MainAuditoriumProjector.md)
 * [Roof blinds](RoofBlinds.md)
-* Top Corridor Curtain
-* Gallery Curtains
+* [Top Corridor Curtain](CurtainControl.md)
+* [Gallery Curtains](CurtainControl.md)
 * Collect batteries and radio packs
 * Collect console key
 ### Auditorium
@@ -63,7 +63,7 @@ Start recording
 * Return console key
 * Return batteries and radio packs
 * [Turn off projector](MainAuditoriumProjector.md)
-* Open all blinds and curtains
+* Open all blinds and [curtains](CurtainControl.md)
 * Turn of all circuits
 * Lock lower lock
 
