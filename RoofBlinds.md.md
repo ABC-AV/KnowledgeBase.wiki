@@ -6,7 +6,7 @@ The lantern contains blinds that can be remotely controlled from the projection 
 
 ## Opening and closing
 
-The switch for the roof blinds is located below the projection room windows, just to the right of the main auditorium projector
+The switch for the roof blinds is located below the projection room windows, just to the right of the [main auditorium projector](MainAuditoriumProjector.md)
 ![2024-05-24_20-34-32_348](https://github.com/ABC-AV/KnowledgeBase/assets/56456682/6c3ab98a-002a-4bad-963a-d047c5a48d0e)
 
 Press and hold the switch until the blinds are in the desired position.
