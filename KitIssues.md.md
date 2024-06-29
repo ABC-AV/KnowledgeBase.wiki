@@ -7,4 +7,4 @@ If you need to report a problem with Above Bar Church AV equipment and unable to
 ### Leader1 radio microphones
 - Fault : The receiver unit for the Leader 1 Handheld/beltpack has an intermittent fault, which causes significant audio interference
 - Mitigation : Use Preacher/Leader2/Leader3 radio packs or Handheld1/Handheld2
-- Next Action : Send receiver unit for servicing
+- Next Action : Receiver unit has been sent for servicing
