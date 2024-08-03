@@ -7,7 +7,7 @@
 * [Top Corridor Curtain](CurtainControl.md)
 * [Gallery Curtains](CurtainControl.md)
 * Collect batteries and radio packs
-* Collect console key
+* [Collect console key](ConsoleKey.md)
 ### Auditorium
 * Unlock both Ogle Road doors
 * Basic lighting
@@ -60,7 +60,7 @@ Start recording
 * Turn off cross
 * Packaway mics, cables, stands and ME-1s
 ### Projection Room
-* Return console key
+* [Return console key](ConsoleKey.md)
 * Return batteries and radio packs
 * [Turn off projector](MainAuditoriumProjector.md)
 * Open all blinds and [curtains](CurtainControl.md)
