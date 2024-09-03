@@ -35,7 +35,7 @@
 * Start livestream
 * Pray with service team
 * Start translation
-Start recording
+* Start recording
 ## During Service
 * Listen to livestream
 * Watch and listen for cues
