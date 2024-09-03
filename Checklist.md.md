@@ -65,7 +65,7 @@
 * [Turn off projector](MainAuditoriumProjector.md)
 * Open all blinds and [curtains](CurtainControl.md)
 * Turn of all circuits
-* Lock lower lock
+* ~~Lock lower lock~~
 
 
 
