@@ -4,7 +4,7 @@ If you need to report a problem with Above Bar Church AV equipment and unable to
 
 ## Known kit issues
 
-### Leader1 radio microphones
-- Fault : The receiver unit for the Leader 1 Handheld/beltpack has an intermittent fault, which causes significant audio interference
-- Mitigation : Use Preacher/Leader2/Leader3 radio packs or Handheld1/Handheld2
-- Next Action : Receiver unit has been sent for servicing
+### IEM 1 (Stereo) Radio pack
+- Fault : The headphone socket of radio pack has an intermittent fault, result in audio in only one ear.
+- Mitigation : IEM 3(ii) has been reconfigured to act as IEM 1, with stereo.
+- Next Action : Radio pack to be sent for servicing
