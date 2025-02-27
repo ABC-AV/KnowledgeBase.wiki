@@ -15,6 +15,8 @@ In addition the team is supported by some of the church staff members:
 * Worship Leader - Ed - Sets the direction and vision for our Sunday services, including service structure and style of music.
 * Communications Coordinator - Abby - Sets the vision and plan for church communication, including style and theming for visual content.
 
+Ed and Abby often complete much of the mid-week visuals preparations.
+
 ## Service Checklist
 Use this check list to help ensure a smooth running service.
 
