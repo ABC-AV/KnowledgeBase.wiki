@@ -1,0 +1,42 @@
+# ProPresenter Notices
+
+## A problem we didn't know needed solving
+In our regular use of notices within ProPresenter we have been using a single presentation containing all the different notice slides, then using different arrangements to show the desired slides at the appropriate point in each service.  We did this originally because we found notice slides would occasionally need correcting but would only be done in a subset of the places it is shown.
+
+However, it has been a struggle dealing with the slideshow mode required before and after the services and then remember to disable when showing notices during the service.
+
+Alongside this, we've been struggling with the countdown timers in our evening services, where it is so easy for other things to distract the team from starting in a timely manner.
+
+So, we're looking for something that can:
+* Allows team to control when specific notices are shown during the service
+* Automatically rotates notices before and after service (plus the hot chocolate break)
+* Provides means of automating countdown timers
+* A single point of truth for all notices
+
+Below is the solution we're currently trying:
+
+## A Solution
+
+### The Announcement presentation
+All the notice slides are kept in a single presentation, `___NOTICES_ announce`. This is very similar to or previous notices presentation in that:
+- it has different arrangements to select the correct set of notices for when shown
+- it is set in slideshow mode to automatically cycle through the notices
+
+However, this presentation is configured to be show on the Announcement layer - as indicated by the green target symbol at the top-right
+
+![AnnouncementTarget](https://github.com/user-attachments/assets/f006b920-ea2a-44c6-bc3c-1b90dd59a2a6)
+
+At the start and end of the service, and any other point requiring cycling notices, click on the first slide of the announce presentation.  This will start it showing on the announcement layer, as indicated by the red loud-hailer icon to the side of the preview pane and can also see at the bottom-right of the update multi-view:
+
+![Multiview-AnnounceOnly](https://github.com/user-attachments/assets/2bf1b92f-c4f7-4581-a693-aa1e0c7e2232)
+
+We have configured our various Looks to only show the Announcements layer on a new 'dummy' screen. To then show on a real screen we have a second presentation.
+
+### The control presentation
+
+To show the notices on the main screen and/or stream we have a second notices control presentation, `___NOTICES_ control`.
+As the name suggests this has a number of slides which provide points of control:
+- Setup screens and start background music (there is an AM and PM variant)
+- Blank screens and stop music
+- Show notices - this uses a screen preview of the dummy announcement screen (that's the stripy yellow background)
+- 
