@@ -38,5 +38,10 @@ To show the notices on the main screen and/or stream we have a second notices co
 As the name suggests this has a number of slides which provide points of control:
 - Setup screens and start background music (there is an AM and PM variant)
 - Blank screens and stop music
-- Show notices - this uses a screen preview of the dummy announcement screen (that's the stripy yellow background)
-- 
+- Show notices - this uses a screen preview of the dummy announcement screen (that's the stripy yellow background), some of these are set to show only for a specific duration
+- Countdowns
+- Notices to be used in the service.
+-- These should be copied from the announcement presentation when preparing content
+-- These should be removed when not needed for a given Sunday (they'll still be available in the announcement presentation)
+
+![ExampleControlPresentation](https://github.com/user-attachments/assets/d36aa2a0-829b-40cc-8559-081561caeeac)
