@@ -45,3 +45,22 @@ As the name suggests this has a number of slides which provide points of control
 -- These should be removed when not needed for a given Sunday (they'll still be available in the announcement presentation)
 
 ![ExampleControlPresentation](https://github.com/user-attachments/assets/d36aa2a0-829b-40cc-8559-081561caeeac)
+
+### The steps
+
+1. Click the 'start' slide of the announcement presentation
+2. Click the 'Start music' slide of the control presentation
+3. Click the 'Notices' slide of the control presentation
+4. Click other slides when they're needed
+
+## The Automation
+
+### Countdown during evening service break
+The arrangement in the control presentation for the evening service break should be started at the start of the break and will show the cycling notices for 5 minutes, before automatically starting the 5 minute countdown.
+
+![PMBreakCountdown](https://github.com/user-attachments/assets/186ee4ad-4e18-4f3a-b7dc-025a2806e5d9)
+
+### Countdown to the evening service
+To ensure the countdown to the evening service begins on time we can use the Calendar feature of ProPresenter.  The Calendar can be accessed from the View menu; add a new calendar entry timed for 18:10 on Sunday evening, to trigger from the evening service playlist the "PM Countdown to Service" arrangement of the control presentation.
+
+![SetupCalenderForServiceStart](https://github.com/user-attachments/assets/4180d6f8-ab58-4acb-9c7d-7cdb297836c2)
