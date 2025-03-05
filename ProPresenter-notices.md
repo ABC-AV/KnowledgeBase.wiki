@@ -26,6 +26,8 @@ However, this presentation is configured to be show on the Announcement layer - 
 
 ![AnnouncementTarget](https://github.com/user-attachments/assets/f006b920-ea2a-44c6-bc3c-1b90dd59a2a6)
 
+We can then choose either to show a slide directly to screen avoiding the slideshow effect (for instance in a service), or to show the announcements layer on screen with the slideshow effect (during automated notices).
+
 At the start and end of the service, and any other point requiring cycling notices, click on the first slide of the announce presentation.  This will start it showing on the announcement layer, as indicated by the red loud-hailer icon to the side of the preview pane and can also see at the bottom-right of the update multi-view:
 
 ![Multiview-AnnounceOnly](https://github.com/user-attachments/assets/2bf1b92f-c4f7-4581-a693-aa1e0c7e2232)
