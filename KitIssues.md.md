@@ -12,4 +12,4 @@ If you need to report a problem with Above Bar Church AV equipment and unable to
 ## Broken lid to sound desk
 - Fault : The roll top lid for the sound desk has now broken in several places and impractical to use
 - Mitigation : Leaving the lip open
-- Next Action : Ordering a replacement (tamdour) to match those of the visual consoles.
+- Next Action : Ordering a replacement (tambour) to match those of the visual consoles.
