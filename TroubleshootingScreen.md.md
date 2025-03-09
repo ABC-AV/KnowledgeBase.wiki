@@ -19,5 +19,8 @@ Check the following:
 * Is the output showing over the top of the ProPresenter controls?
 > Exit and restart ProPresenter - this sometimes happens if ProPresenter has been running while the rest of the visual equipment has been turned off.
 
+* Is the Kramer set to show the iMac?
+> There is a Kramer switch under the iMac by the operator's right knee. This allows switching between an HDMI input under the stage, and the iMac. Check the lights indicating what input is selected.
+
 * Have all the projection room circuits been [turned on](ProjectionRoom.md)?
 * Has the projector been [turned on](MainAuditoriumProjector.md)?
