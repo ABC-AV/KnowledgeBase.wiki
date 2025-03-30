@@ -2,7 +2,7 @@
 
 ## Is sound being sent to the sound desk?
 * Video is playing and has sound?
-> ProPresenter has a visual sound metre on the left side of the screen preview.
+> ProPresenter has a visual sound meter on the left side of the screen preview.
 
 * Radio Mic is turned on and un-muted?
 > The power button for the radio beltpacks is under the battery flap.
@@ -61,7 +61,7 @@ If nothing, then:
 # Is sound leaving the sound desk?
 There is a large VU to the right of the main screen on the sound desk, showing the main output mix. If nothing:
 
-Ensure no Cue's have been selected
+Ensure no Cues have been selected
 Press Clear button below main screen
 
 Ensure set to FoH
@@ -71,6 +71,6 @@ Is the master output faded up and turned on?
 The red master channel needs to be turned on and fader set to -5dB
 
 Has the PA circuit tripped in the projection room?
-This happens every few weeks, it can be reset in the lidded box alongside the main projection room switches.
+This happens every few weeks, it can be reset in the white lidded box to the left of the main projection room circuits.
 
 Caution! Make sure to turn everything down before resetting - otherwise it may suddenly come on very loud and you’ll need to run back down to the auditorium to set at a sensible level.
