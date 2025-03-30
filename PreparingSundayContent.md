@@ -19,3 +19,4 @@
 |Pull in bible passages as needed|||
 |Create sermon slides|||
 |Verify looks works correctly, thinking about transitions between items in the the playlist.|||
+|Export sermon slides for the East|||
