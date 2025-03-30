@@ -23,4 +23,6 @@ Check the following:
 > There is a Kramer switch under the iMac by the operator's right knee. This allows switching between an HDMI input under the stage, and the iMac. Check the lights indicating what input is selected.
 
 * Have all the projection room circuits been [turned on](ProjectionRoom.md)?
+> The SDI to HDMI converters feeding the main project, and the front TV screens, only turn on when the projection room circuits are all on. If these are off then the projector won't work - also the fixed wide shot camera (camera 4) will not show on the vision mixer.
+
 * Has the projector been [turned on](MainAuditoriumProjector.md)?
