@@ -18,4 +18,4 @@ _Note: These are not under control of main lighting desk or AnyScene buttons._
 Use the switches by the Ogle Road or Lounge doors, or the switch in the projection room under the window to the right of the main projector.
 
 ## The switches aren't working
-The auditorium switches are disabled when the main projection room switches are turned on.
+The auditorium switches are disabled when the main projection room circuits are turned on.
