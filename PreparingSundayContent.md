@@ -24,4 +24,5 @@
 
 ## YouTube
 |What|Why|How|
-|Create a scheduled YouTube video for the Sunday service|---|---|
+|---|---|---|
+|Create a scheduled YouTube video for the Sunday service|||
