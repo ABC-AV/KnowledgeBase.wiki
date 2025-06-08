@@ -21,3 +21,7 @@
 |Check videos do not loop.|When a video is dragged into a slide as a media cue, it will loop by default.|To fix this, right click on the slide and inspect it. In the inspector there is a tab which will let you choose not to loop. For portrait format videos you can also choose to show an out of focus background.|
 |Verify looks works correctly, thinking about transitions between items in the the playlist.||
 |Export sermon slides for the East|The East site are currently using the same sermon slides a week behind city. Therefore we need to make them available in SharePoint after creating them.|Right click on the sermon presentation in the playlist. Export the sermon presentation as a bundle into the relevant Sunday service East folder for the week they'll apply.|
+
+## YouTube
+|What|Why|How|
+|Create a scheduled YouTube video for the Sunday service|---|---|
