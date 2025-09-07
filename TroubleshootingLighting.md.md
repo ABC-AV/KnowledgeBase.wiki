@@ -10,12 +10,12 @@ If the buttons don’t respond it will be because something else is controlling 
 > Remove the lead connected to the white socket at the back of the space behind the radio receivers and CD player.
 
 ## Fluorescent Lighting
-We generally avoid using the flourescent lights during services and other events, but they can be useful when first arriving in the building.
+We generally avoid using the fluorescent lights during services and other events, but they can be useful when first arriving in the building.
 
 _Note: These are not under control of main lighting desk or AnyScene buttons._
 
-## How to turn on/off
+### How to turn on/off
 Use the switches by the Ogle Road or Lounge doors, or the switch in the projection room under the window to the right of the main projector.
 
-## The switches aren't working
+### The switches aren't working
 The auditorium switches are disabled when the main projection room circuits are turned on.
