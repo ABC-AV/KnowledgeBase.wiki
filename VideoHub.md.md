@@ -39,17 +39,17 @@ graph LR
     HDMI_BO -->|HDMI| CONV3
 
     %% SDI to Matrix
-    CONV1 -->|SDI In 1<br/>Grey sleeve| SDI_MATRIX
-    CONV2 -->|SDI In 2<br/>Orange sleeve| SDI_MATRIX
-    CONV3 -->|SDI In 3<br/>Red sleeve| SDI_MATRIX
-    SDI_IN4[SDI Input 4] -->|SDI In 4<br/>Purple sleeve| SDI_MATRIX
-    SDI_IN5[SDI Input 5] -->|SDI In 5<br/>Yellow sleeve| SDI_MATRIX
+    CONV1 -->|SDI In 1<br/><span style='color:grey'>Grey sleeve</span>| SDI_MATRIX
+    CONV2 -->|SDI In 2<br/><span style='color:orange'>Orange sleeve</span>| SDI_MATRIX
+    CONV3 -->|SDI In 3<br/><span style='color:red'>Red sleeve</span>| SDI_MATRIX
+    SDI_IN4[SDI Input 4] -->|SDI In 4<br/><span style='color:purple'>Purple sleeve</span>| SDI_MATRIX
+    SDI_IN5[SDI Input 5] -->|SDI In 5<br/><span style='color:gold'>Yellow sleeve</span>| SDI_MATRIX
 
     %% Matrix to Displays
-    SDI_MATRIX -->|SDI Out 1<br/>White sleeve| DISP_AUD
-    SDI_MATRIX -->|SDI Out 2<br/>Brown sleeve| CONV_SDI_HDMI
-    SDI_MATRIX -->|SDI Out 3<br/>Blue sleeve| CONV_SDI_AUDIO
-    SDI_MATRIX -->|SDI Out 4<br/>Green sleeve| SDI_OUT4
+    SDI_MATRIX -->|SDI Out 1<br/><span style='color:white;text-shadow:0 0 2px black'>White sleeve</span>| DISP_AUD
+    SDI_MATRIX -->|SDI Out 2<br/><span style='color:brown'>Brown sleeve</span>| CONV_SDI_HDMI
+    SDI_MATRIX -->|SDI Out 3<br/><span style='color:blue'>Blue sleeve</span>| CONV_SDI_AUDIO
+    SDI_MATRIX -->|SDI Out 4<br/><span style='color:green'>Green sleeve</span>| SDI_OUT4
     CONV_SDI_HDMI -->|HDMI| CONV_HDMI_VGA
     CONV_HDMI_VGA -->|VGA| DISP_STAGE
 
