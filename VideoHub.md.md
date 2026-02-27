@@ -19,6 +19,10 @@ graph LR
         CONV_HDMI_VGA[HDMI→VGA<br/>Converter]
     end
 
+    subgraph "SDI to Audio Conversion"
+        CONV_SDI_AUDIO[SDI to Audio<br/>Converter]
+    end
+
     subgraph "Video Distribution"
         SDI_MATRIX[SDI Matrix Switcher<br/>8 Input / 4 Output]
     end
@@ -26,7 +30,6 @@ graph LR
     subgraph "Displays"
         DISP_AUD[Auditorium Display<br/>-Out 1-]
         DISP_STAGE[Stage Display<br/>-Out 2-]
-        SDI_OUT3[Audio Output<br/>-Out 3-]
         SDI_OUT4[Vision Mixer 5<br/>-Out 4-]
     end
 
@@ -45,7 +48,7 @@ graph LR
     %% Matrix to Displays
     SDI_MATRIX -->|SDI Out 1<br/>White sleeve| DISP_AUD
     SDI_MATRIX -->|SDI Out 2<br/>Brown sleeve| CONV_SDI_HDMI
-    SDI_MATRIX -->|SDI Out 3<br/>Blue sleeve| SDI_OUT3
+    SDI_MATRIX -->|SDI Out 3<br/>Blue sleeve| CONV_SDI_AUDIO
     SDI_MATRIX -->|SDI Out 4<br/>Green sleeve| SDI_OUT4
     CONV_SDI_HDMI -->|HDMI| CONV_HDMI_VGA
     CONV_HDMI_VGA -->|VGA| DISP_STAGE
@@ -57,7 +60,7 @@ graph LR
     classDef display fill:#e1ffe1,stroke:#00cc66,stroke-width:2px,color:#000
 
     class MAC_AUD,MAC_STAGE,HDMI_BO,SDI_IN4,SDI_IN5 source
-    class CONV1,CONV2,CONV3,CONV_SDI_HDMI,CONV_HDMI_VGA converter
+    class CONV1,CONV2,CONV3,CONV_SDI_HDMI,CONV_HDMI_VGA,CONV_SDI_AUDIO converter
     class SDI_MATRIX matrix
-    class DISP_AUD,DISP_STAGE,SDI_OUT3,SDI_OUT4 display
+    class DISP_AUD,DISP_STAGE,SDI_OUT4 display
 ```
