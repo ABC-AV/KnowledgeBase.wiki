@@ -41,9 +41,10 @@ graph LR
     %% SDI to Matrix
     CONV1 -->|SDI In 1<br/>⚪ Grey sleeve| SDI_MATRIX
     CONV2 -->|SDI In 2<br/>🟠 Orange sleeve| SDI_MATRIX
-    CONV3 -->|SDI In 3<br/>🔴 Red sleeve| SDI_MATRIX
+    CONV3 -->|SDI In 3<br/>🟣 Purple sleeve<br/>black tie| SDI_MATRIX
     SDI_IN4[SDI Input 4] -->|SDI In 4<br/>🟣 Purple sleeve| SDI_MATRIX
     SDI_IN5[SDI Input 5] -->|SDI In 5<br/>🟡 Yellow sleeve| SDI_MATRIX
+    SDI_IN6[SDI Input 6] -->|SDI In 6<br/>🔴 Red sleeve| SDI_MATRIX
 
     %% Matrix to Displays
     SDI_MATRIX -->|SDI Out 1<br/>⚪ White sleeve| DISP_AUD
@@ -59,7 +60,7 @@ graph LR
     classDef matrix fill:#ffe1f5,stroke:#cc0066,stroke-width:2px,color:#000
     classDef display fill:#e1ffe1,stroke:#00cc66,stroke-width:2px,color:#000
 
-    class MAC_AUD,MAC_STAGE,HDMI_BO,SDI_IN4,SDI_IN5 source
+    class MAC_AUD,MAC_STAGE,HDMI_BO,SDI_IN4,SDI_IN5,SDI_IN6 source
     class CONV1,CONV2,CONV3,CONV_SDI_HDMI,CONV_HDMI_VGA,CONV_SDI_AUDIO converter
     class SDI_MATRIX matrix
     class DISP_AUD,DISP_STAGE,SDI_OUT4 display
