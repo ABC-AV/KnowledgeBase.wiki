@@ -17,7 +17,7 @@ graph LR
     end
 
     subgraph "SDI to HDMI/VGA Conversion"
-        CONV_SDI_HDMI[SDI→HDMI<br/>Converter]
+        CONV_SDI_HDMI[SDI→HDMI<br/>UpDownCross Converter]
         CONV_HDMI_VGA[HDMI→VGA<br/>Converter]
     end
 
