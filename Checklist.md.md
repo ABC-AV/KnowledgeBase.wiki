@@ -23,6 +23,7 @@
 * Full sound check
 * Confirm song arrangements
 * Look for interesting camera angles
+* Check that sound is reaching OBS correctly and in sync with video (restart the Mac Mini if not)
 * Ensure stage is clutter-free
 ## Before Service
 * Check mics for preacher, leader, etc.
@@ -32,7 +33,7 @@
 * Turn on fairy lights
 * Start notices and music
 * Check lounge screens and audio
-* Start livestream
+* Start livestream - and verify on your phone that it's working correctly
 * Pray with service team
 * Start translation
 * Start recording
@@ -40,7 +41,7 @@
 * Listen to livestream
 * Watch and listen for cues
 * Worship and Praise
-* Lookout for your team mates
+* Look out for your team mates
 ## After Service
 * Switch livestream to Outro
 * Set lights
@@ -49,7 +50,7 @@
 * Stop livestream
 ## Before Leaving
 ### Auditorium
-* Packaway Camcorder
+* Pack away Camcorder
 * Turn off rear projector
 * Close ProPresenter
 * Turn off sound desk
@@ -58,14 +59,12 @@
 * Open gallery blinds
 * Turn off fairy lights
 * Turn off cross
-* Packaway mics, cables, stands and ME-1s
+* Pack away mics, cables, stands and ME-1s
 ### Projection Room
 * [Return console key](ConsoleKey.md)
 * Return batteries and radio packs
 * [Turn off projector](MainAuditoriumProjector.md)
 * Open all blinds and [curtains](CurtainControl.md)
-* Turn of all circuits
-* ~~Lock lower lock~~
-
+* Turn off all circuits
 
 
