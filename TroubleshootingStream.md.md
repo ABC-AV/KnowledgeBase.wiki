@@ -33,6 +33,9 @@ Verify that the stream exists, is set to public, and has the right stream key.
 3. You'll see a list of upcoming streams.
 4. Verify that the upcoming stream's visibility is "Public" and not "Private" or "Unlisted".
 5. To check the stream key, click on the stream and under settings you'll see a stream key which you can show (to compare with OBS) and copy into OBS if needed.
-6. If the stream is missing, click "Schedule stream" and reuse settings from a previous stream, updating as necessary (make sure to change from Unlisted to Public!)
 
 <img width="588" height="338" alt="image" src="https://github.com/user-attachments/assets/26c2691c-d51c-4110-89c6-0d33d4457528" />
+
+6. If the stream is missing, click "Schedule stream" and reuse settings from a previous stream, updating as necessary (make sure to change from Unlisted to Public!)
+
+When we start streaming from OBS with the correct stream key, the first upcoming stream will become live. From the Youtube Studio interface you should be able to see the stream live.
