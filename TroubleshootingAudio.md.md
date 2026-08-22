@@ -14,7 +14,7 @@
 > The receiver units, to left of sound desk, indicate whether radio pack is on or muted, also shows VUs for radio and audio strength
 
 * Instrument is plugged in to the correct place, unmuted and being played?
-> The AboveBar guitar pedal boards include a mute pedal, check it hasn't been muted
+> The Above Bar guitar pedal boards include a mute pedal, check it hasn't been muted
 
 ## Is sound reaching the sound desk?
 * Are there any lights on VU meter above the input channel?
@@ -28,6 +28,12 @@ If nothing, then:
 > Press twice and hold the `View` button to the far left of the digital scribble strip to see which input each channel has been assigned.
 > * Those starting with `L` are assigned from the XLR sockets on the rear of the desk
 > * Those starting with `SL` are assigned from the stage boxes, using S-Link. The main stage box is channels 1->24, while the stage box within the drum booth are 25->32.
+
+* Do you need phantom power?
+> Some of the DI boxes we have require phantom power (e.g. the bass DI box)
+> Some microphones need phantom power (Ed's mic, the Rode mics)
+> Without phantom power there will be no output from the channel
+> Turn on `+48v` on the sound desk for that channel
 
 * Is the input gain too low?
 > * Press the `Sel` button above the channel strip to select the channel.
