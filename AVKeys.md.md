@@ -11,7 +11,7 @@ Further keys may be required to access different area of the building.  Please e
 
 ### Master Key
 
-Since Summer 2024 individuals no longer hold master keys. Instead we can collect a 'master' key from the key press (aka safe) by the Ogle Road door.  There are 3 keys available for us by all ministries, it may be necessary to share with other ministries or track down other ministry users.
+Individuals can collect a 'master' key from the key press (aka safe) by the Ogle Road door.  There are 3 keys available for us by all ministries, it may be necessary to share with other ministries or track down other ministry users.
 
 The master key might be necessary to open the auditorium door, or other doors to move around the building, if you are the first in. The master will almost certainly be needed to get into the church office. The master key shouldn't be needed to access the projection room - we are using only the top 5Y projection room lock.
 
