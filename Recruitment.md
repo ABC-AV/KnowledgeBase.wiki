@@ -1,6 +1,6 @@
 Below are some pointers to help identify potential candidates to join the Above Bar Church AV team, a suggestion of a personal invite you can extend, plus some responses to common concerns and excuses.
 
-# Spotting Guide for Leaders
+# Spotting Guide
 
 We're not primarily looking for technical experts.
 
@@ -56,6 +56,10 @@ Typically, team members serve around one Sunday service every three weeks. It is
 
 That's completely okay. Showing an interest isn't signing in blood! We'd love to help you explore what the ministry involves so you can make an informed decision about whether it's the right fit for you.
 
-# A Simple Phrase for Leaders
+# A Simple Phrase to encourage next step
 
 > "I'm not inviting you to join the AV team today. I'm inviting you to explore whether AV ministry might be a place where God could use your gifts to help others encounter Jesus."
+
+# Next Step
+
+Fill in the online [Join a Team](https://abovebar.churchsuite.com/-/forms/a9mzrsis) form to register you interest and we will be in contact to continue the conversation.
